@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou Yuri 👋
 
-<!--
-**YuriDuk/YuriDuk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Desenvolvedor no Banco do Brasil  
+⚙️ Experiência principal: Angular e Cobol 
+📊 Interesse em soluções financeiras e escalabilidade  
 
-Here are some ideas to get you started:
+---
+### 🚀 Tecnologias
+- Backend: Java, Spring Boot, Python, Cobol, Natural
+- Frontend: Typescipt, JS, Angular, Webpack
+- Banco de Dados: PostgreSQL, Oracle
+- Ferramentas: Git, Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
